@@ -1,0 +1,214 @@
+cv:
+  name: Buyun (Bruce) Tang
+  label: Senior Scientist, Machine Learning & Agentic AI for Drug Discovery
+  email: ""
+  location: Boston, MA
+  image: ""
+  summary: Ph.D. biochemist and machine learning scientist with 6+ years in pharmaceutical R&D, working at the interface of computational and experimental science to build and deploy predictive models that turn experimental data into decisions.
+
+  social_networks:
+    - network: LinkedIn
+      username: tangb
+    - network: GitHub
+      username: drbrucetang
+
+  sections:
+    Experience:
+      - company: Sanofi, Integrated Drug Discovery
+        position: Senior Scientist
+        location: Boston, MA
+        start_date: 2023
+        end_date: present
+        highlights:
+          - "Led development, validation and deployment of predictive AI/ML pipelines (Chemprop D-MPNN, GCN, Random Forest, XGBoost, SVM) in an active-learning loop, where each model-selected experimental batch refines the next round of training."
+          - "Showed that training-set diversity drives generalization: recovered 68-85% of HTS actives from only 25% of the library screened (retrospective), and achieved a 79% hit rate with 23% novel scaffolds in a prospective external library screen. Recognized with Sanofi's 2026 Global IDD Breakthrough Innovation Award."
+          - "Built and deployed two agentic AI automations with agentic coding tools such as Claude Code, one for compound ordering and one for external profiling requests. Each cut a routine task from 5-10 min to 1-2 min, with no transcription errors and no changes to underlying systems."
+          - "Designed a 'one-click-and-run' multiplex assay automation workflow, eliminating manual intervention and improving cycle time by 20%."
+          - "Scientific lead for activity- and binding-based assays across multiple portfolios; analyzed tens of thousands of data points that informed optimization decisions and elucidated mechanisms of action through enzyme kinetics modeling."
+          - "Direct cross-functional, multi-site project teams and manage CRO partnerships across concurrent programs; mentor junior scientists and summer interns."
+
+      - company: Sanofi, Integrated Drug Discovery
+        position: Biochemistry Scientist
+        start_date: 2020
+        end_date: 2023
+        highlights:
+          - "Directed multiple HTS campaigns for Oncology and RND portfolios, owning assay design and development, hit validation, IC50 determination and mechanism-of-action studies."
+          - "Served as scientific liaison to department and cluster heads, presenting Hit-to-Lead strategies and Go/No-Go recommendations that shaped portfolio decisions."
+          - "Core project team member taking programs from target identification through Hit-to-Lead, ADME optimization and preclinical candidate development."
+
+      - company: Indiana University School of Medicine
+        position: Graduate Research Assistant
+        location: Indianapolis, IN
+        start_date: 2015
+        end_date: 2020
+        highlights:
+          - "Developed high-throughput assays to screen compounds against glycogen synthase and solved multiple protein-ligand complex structures by X-ray crystallography."
+          - "Improved compound potency by more than 300-fold through iterative medicinal chemistry optimization."
+          - "Supported Maze Therapeutics with preclinical compound development that advanced to a Phase I clinical trial."
+
+    Education:
+      - institution: Indiana University School of Medicine
+        location: Indianapolis, IN
+        area: Biochemistry and Molecular Biology
+        studyType: Ph.D.
+        start_date: 2015
+        end_date: 2020
+
+      - institution: Iowa State University
+        location: Ames, IA
+        area: Plant Biology
+        studyType: M.S.
+        start_date: 2012
+        end_date: 2015
+
+      - institution: Huazhong Agricultural University
+        location: Wuhan, China
+        area: Plant Biology
+        studyType: B.S.
+        start_date: 2008
+        end_date: 2012
+
+    Publications:
+      - title: "Machine Learning-Guided Iterative Screening for Accelerated Hit Finding in Drug Discovery"
+        authors:
+          - Tang, B.
+          - et al.
+        publisher: "Journal of Chemical Information and Modeling (2026), under review"
+
+      - title: "Computational-Experimental Integration in Small-Molecule Drug Discovery: Lessons, Limitations and Promises from an Industry Perspective"
+        authors:
+          - Kombo, D.
+          - et al.
+        publisher: "Expert Opinion on Drug Discovery (2026), in revision"
+
+      - title: "A Comprehensive Discovery Platform for ELOVL1 Small Molecule Inhibitors Targeting Very Long Chain Fatty Acid Synthesis in Adrenoleukodystrophy"
+        authors:
+          - Holley, S.
+          - et al.
+        publisher: "Journal of Biological Chemistry (2026)"
+
+      - title: "Elovl1 inhibition reduced very long chain fatty acids in a mouse model of adrenoleukodystrophy"
+        authors:
+          - Huang, J.Y.
+          - et al.
+        publisher: "iScience (2025)"
+
+      - title: "An enzyme activity-based workflow for the identification and characterization of covalent inhibitors"
+        authors:
+          - Tang, B.
+          - Gladysheva, T.
+          - Lang, P.
+        publisher: "SLAS Discovery (2025)"
+
+      - title: "Automation of multiplex biochemical assays to enhance productivity and reduce cycle time using a modular robotic platform"
+        authors:
+          - Tang, B.
+          - et al.
+        publisher: "SLAS Technology (2024)"
+
+      - title: "Brain glycogen serves as a critical glucosamine cache required for protein glycosylation"
+        authors:
+          - Sun, R.C.
+          - et al.
+        publisher: "Cell Metabolism (2021)"
+
+      - title: "Discovery and development of small-molecule inhibitors of glycogen synthase"
+        authors:
+          - Tang, B.
+          - et al.
+        publisher: "Journal of Medicinal Chemistry (2020)"
+
+      - title: "GSK3-like kinase BIN2 phosphorylates RD26 to potentiate drought signaling in Arabidopsis"
+        authors:
+          - Tang, B.
+          - et al.
+        publisher: "Plant Journal (2019), co-first author"
+
+      - title: "The AP2/ERF transcription factor TINY modulates brassinosteroid-regulated plant growth and drought responses in Arabidopsis"
+        authors:
+          - Xie, Z.
+          - et al.
+        publisher: "Plant Cell (2019)"
+
+      - title: "Ferrochelatase is a therapeutic target for ocular neovascularization"
+        authors:
+          - Basavarajappa, H.D.
+          - et al.
+        publisher: "EMBO Molecular Medicine (2017)"
+
+      - title: "RD26 mediates crosstalk between drought and brassinosteroid signalling pathways"
+        authors:
+          - Ye, H.
+          - et al.
+        publisher: "Nature Communications (2017)"
+
+      - title: "QQS orphan gene regulates carbon and nitrogen partitioning across species via NF-YC interactions"
+        authors:
+          - Li, L.
+          - et al.
+        publisher: "Proceedings of the National Academy of Sciences (2015)"
+
+    Awards:
+      - title: "Global IDD Awards: Breakthrough Innovation"
+        authors:
+          - Sanofi
+        date: 2026
+        awarder: Sanofi
+
+      - title: "Outstanding Original Research Article Award"
+        authors:
+          - The Plant Journal
+        date: 2019
+        awarder: The Plant Journal
+
+      - title: "Best Poster Award, 3rd Annual Diabetes & Metabolic Disease Symposium"
+        authors:
+          - Indiana University School of Medicine
+        date: 2017
+        awarder: Indiana University School of Medicine
+
+      - title: "DeVault Fellowship, Diabetes & Obesity Research Training Program"
+        authors:
+          - Indiana University School of Medicine
+        date: 2016
+        awarder: Indiana University School of Medicine
+
+      - title: "China National Scholarship (top 1%)"
+        authors:
+          - Huazhong Agricultural University
+        date: 2011
+        awarder: Huazhong Agricultural University
+
+    Skills:
+      - name: AI/ML & Predictive Modeling
+        icon: fa-solid fa-brain
+        keywords: "Random Forest, XGBoost, SVM, Graph Neural Networks, Chemprop (D-MPNN), Active Learning, Model Benchmarking & Validation, Agentic AI Automation, Claude Code, Chemical Space Analysis, Molecular Fingerprints"
+
+      - name: Programming & Data Science
+        icon: fa-solid fa-code
+        keywords: "Python, PyTorch, TensorFlow, scikit-learn, JMP, Git, Kinetic & Dose-Response Modeling, Design of Experiments"
+
+      - name: Protein Science & Structural Biology
+        icon: fa-solid fa-dna
+        keywords: "X-ray Crystallography, CCP4, COOT, PyMOL, Recombinant Protein Expression & Purification, Baculovirus/Insect Cell Expression"
+
+      - name: Biochemical & Biophysical Methods
+        icon: fa-solid fa-flask
+        keywords: "Assay Development (Luminescence, Fluorescence, HTRF), Liquid Chromatography, Mass Spectrometry, Enzyme Kinetics, ITC, DSF"
+
+      - name: Laboratory Automation & HTS
+        icon: fa-solid fa-robot
+        keywords: "Echo, inSPIRE, Tecan, Tempest, Mantis, Multidrop"
+
+    Certificates:
+      - name: Machine Learning
+        issuer: O.P. Jindal Global University
+        icon: fa-solid fa-certificate
+
+      - name: Neural Networks & Deep Learning
+        issuer: Coursera
+        icon: fa-solid fa-certificate
+
+      - name: LC-MS Method Development & Validation
+        issuer: ASMS
+        icon: fa-solid fa-certificate
