@@ -22,11 +22,11 @@ latest_posts:
   enabled: false
 ---
 
-I work where experiments and algorithms meet. I'm a Ph.D. biochemist and machine learning scientist in pharmaceutical R&D, and I build predictive models that decide what to test next at the bench, and agentic AI automations that give scientists their time back.
+I work where experiments and algorithms meet. I'm a Ph.D. biochemist and machine learning scientist in pharmaceutical R&D, and I build predictive models that decide what to test next at the bench, and agentic AI tools that give scientists their time back.
 
-My active-learning screening pipelines let each model-selected batch of experiments sharpen the next round of training. In retrospective studies they recovered 68-85% of high-throughput screening actives from only 25% of the library, and in a prospective external library screen they reached a 79% hit rate. This work was recognized with Sanofi's 2026 Global IDD Breakthrough Innovation Award. I also build agentic AI tools with coding agents such as Claude Code that cut routine lab-operations tasks from 5-10 minutes to 1-2 minutes.
+My active-learning screening pipelines let each model-selected batch of experiments sharpen the next round of training, recovering about 80% of actives while screening only 10-20% of a chemical library. This work was recognized with Sanofi's 2026 Global IDD Award of Breakthrough Innovation. I also build agentic AI tools that cut routine research and analytics tasks by 5-10x, and I lead our site's AI Use Case Initiative, upskilling colleagues in LLM and agentic AI workflows.
 
-I came to machine learning from the bench. My Ph.D. at Indiana University School of Medicine centered on protein science, X-ray crystallography and enzyme kinetics, work that improved compound potency more than 300-fold. Today I lead assay and screening science for drug discovery programs, direct multi-site project teams, manage CRO partnerships and mentor junior scientists.
+I came to machine learning from the bench. My Ph.D. at Indiana University School of Medicine centered on protein science, X-ray crystallography and enzyme kinetics, and led to first-in-class glycogen synthase inhibitors with more than 300-fold improved potency. Today I serve as scientific lead for oncology and neurology hit-to-lead campaigns across covalent, PROTAC and molecular glue modalities, advise department heads on data-driven Go/No-Go decisions, direct CRO partnerships and mentor junior scientists.
 
 See my [publications](/publications/) and [CV](/cv/) for details.
 

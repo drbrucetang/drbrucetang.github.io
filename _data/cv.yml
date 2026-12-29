@@ -4,7 +4,7 @@ cv:
   email: ""
   location: Boston, MA
   image: ""
-  summary: Ph.D. biochemist and machine learning scientist with 6+ years in pharmaceutical R&D, working at the interface of computational and experimental science to build and deploy predictive models that turn experimental data into decisions.
+  summary: "Ph.D. biochemist and machine learning scientist with 6+ years in pharmaceutical R&D, bridging hands-on biochemistry, biophysics and structure-based design with classical ML, deep learning (GNNs) and active-learning models to accelerate small-molecule drug discovery. Scientific lead for oncology and neurology hit-to-lead campaigns across covalent, PROTAC and molecular glue modalities; architected ML-guided screening pipelines that recovered ~80% of actives while screening only 10–20% of chemical libraries. Trusted advisor to department heads on data-driven Go/No-Go decisions and site lead for the AI Use Case Initiative, upskilling colleagues in LLM and agentic AI workflows to achieve >10-fold efficiency gains. Team-first partner uniting biology, medicinal chemistry, DMPK, preclinical safety and external CROs across global sites to advance programs from target validation to lead optimization."
 
   social_networks:
     - network: LinkedIn
@@ -20,21 +20,24 @@ cv:
         start_date: 2023
         end_date: present
         highlights:
-          - "Led development, validation and deployment of predictive AI/ML pipelines (Chemprop D-MPNN, GCN, Random Forest, XGBoost, SVM) in an active-learning loop, where each model-selected experimental batch refines the next round of training."
-          - "Showed that training-set diversity drives generalization: recovered 68-85% of HTS actives from only 25% of the library screened (retrospective), and achieved a 79% hit rate with 23% novel scaffolds in a prospective external library screen. Recognized with Sanofi's 2026 Global IDD Breakthrough Innovation Award."
-          - "Built and deployed two agentic AI automations with agentic coding tools such as Claude Code, one for compound ordering and one for external profiling requests. Each cut a routine task from 5-10 min to 1-2 min, with no transcription errors and no changes to underlying systems."
-          - "Designed a 'one-click-and-run' multiplex assay automation workflow, eliminating manual intervention and improving cycle time by 20%."
-          - "Scientific lead for activity- and binding-based assays across multiple portfolios; analyzed tens of thousands of data points that informed optimization decisions and elucidated mechanisms of action through enzyme kinetics modeling."
-          - "Direct cross-functional, multi-site project teams and manage CRO partnerships across concurrent programs; mentor junior scientists and summer interns."
+          - "Led the end-to-end development and deployment of active-learning ML pipelines for hit finding across therapeutic areas, integrating assay data to iteratively refine model selection and training."
+          - "Developed classical ML and deep learning models to predict ADME properties, accelerating medicinal chemistry compound prioritization and SAR-driven optimization."
+          - "Built and deployed agentic AI tools to automate research and data analytics workflows, reducing routine task timelines by 5–10x."
+          - "Authored version-controlled, reproducible Python and PyTorch machine learning workflows on GitHub to standardize team modeling practices."
+          - "Served as scientific lead for hit identification and hit-to-lead optimization across covalent, non-covalent, PROTAC, and molecular glue modalities, defining mechanisms of action through dose-response, enzyme kinetics, and competition experiments."
+          - "Spearheaded the local AI Use Case Initiative, training department scientists to apply AI tools for scientific reasoning and automated analytics."
+          - "Directed CRO partnerships for multi-site kinase and safety profiling and mentored junior scientists and interns to strengthen experimental execution."
 
       - company: Sanofi, Integrated Drug Discovery
         position: Biochemistry Scientist
+        location: Boston, MA
         start_date: 2020
         end_date: 2023
         highlights:
-          - "Directed multiple HTS campaigns for Oncology and RND portfolios, owning assay design and development, hit validation, IC50 determination and mechanism-of-action studies."
-          - "Served as scientific liaison to department and cluster heads, presenting Hit-to-Lead strategies and Go/No-Go recommendations that shaped portfolio decisions."
-          - "Core project team member taking programs from target identification through Hit-to-Lead, ADME optimization and preclinical candidate development."
+          - "Directed multiple high-throughput screening (HTS) campaigns across oncology and neurology targets, owning assay design, hit validation, IC₅₀ determination, and mechanism-of-action studies."
+          - "Engineered automated in vitro workflows on the Thermo inSPIRE platform, designing \"one-click-and-run\" multiplex biochemical assays that increased throughput and cut cycle times by 20%."
+          - "Acted as scientific liaison to department and cluster heads, delivering hit-to-lead strategies and data-driven Go/No-Go recommendations that directly shaped portfolio decisions."
+          - "Drove cross-functional drug discovery programs as a core project team member, advancing assets from target identification through hit-to-lead, ADME optimization, and preclinical candidate selection."
 
       - company: Indiana University School of Medicine
         position: Graduate Research Assistant
@@ -42,9 +45,10 @@ cv:
         start_date: 2015
         end_date: 2020
         highlights:
-          - "Developed high-throughput assays to screen compounds against glycogen synthase and solved multiple protein-ligand complex structures by X-ray crystallography."
-          - "Improved compound potency by more than 300-fold through iterative medicinal chemistry optimization."
-          - "Supported Maze Therapeutics with preclinical compound development that advanced to a Phase I clinical trial."
+          - "Discovered first-in-class glycogen synthase inhibitors by developing novel affinity- and activity-based high-throughput assays and screening the 50k ChemBridge DIVERSet library."
+          - "Solved multiple ligand-bound X-ray crystal structures and partnered on structure-guided medicinal chemistry optimization, boosting compound potency by >300-fold."
+          - "Defined compound mechanisms of action through enzyme kinetics, mutagenesis, and SAR studies, identifying potent, non-toxic leads that suppressed glycogen accumulation in disease cell lines."
+          - "Enabled external translation by providing preclinical compound characterization to Maze Therapeutics for a program that successfully advanced into Phase I clinical trials."
 
     Education:
       - institution: Indiana University School of Medicine
@@ -56,30 +60,32 @@ cv:
 
       - institution: Iowa State University
         location: Ames, IA
-        area: Plant Biology
+        area: Genetics
         studyType: M.S.
         start_date: 2012
         end_date: 2015
 
       - institution: Huazhong Agricultural University
         location: Wuhan, China
-        area: Plant Biology
+        area: Biology
         studyType: B.S.
         start_date: 2008
         end_date: 2012
+        highlights:
+          - "GPA 3.61/4.0; ranked 1st of 130 in department"
 
     Publications:
       - title: "Machine Learning-Guided Iterative Screening for Accelerated Hit Finding in Drug Discovery"
         authors:
-          - Tang, B.
+          - Tang, B.*
           - et al.
-        publisher: "Journal of Chemical Information and Modeling (2026), under review"
+        publisher: "Journal of Chemical Information and Modeling (2026), in revision"
 
       - title: "Computational-Experimental Integration in Small-Molecule Drug Discovery: Lessons, Limitations and Promises from an Industry Perspective"
         authors:
           - Kombo, D.
           - et al.
-        publisher: "Expert Opinion on Drug Discovery (2026), in revision"
+        publisher: "Expert Opinion on Drug Discovery (2026), accepted"
 
       - title: "A Comprehensive Discovery Platform for ELOVL1 Small Molecule Inhibitors Targeting Very Long Chain Fatty Acid Synthesis in Adrenoleukodystrophy"
         authors:
@@ -95,14 +101,14 @@ cv:
 
       - title: "An enzyme activity-based workflow for the identification and characterization of covalent inhibitors"
         authors:
-          - Tang, B.
+          - Tang, B.*
           - Gladysheva, T.
           - Lang, P.
         publisher: "SLAS Discovery (2025)"
 
       - title: "Automation of multiplex biochemical assays to enhance productivity and reduce cycle time using a modular robotic platform"
         authors:
-          - Tang, B.
+          - Tang, B.*
           - et al.
         publisher: "SLAS Technology (2024)"
 
@@ -114,15 +120,20 @@ cv:
 
       - title: "Discovery and development of small-molecule inhibitors of glycogen synthase"
         authors:
-          - Tang, B.
+          - Tang, B.*
           - et al.
         publisher: "Journal of Medicinal Chemistry (2020)"
 
-      - title: "GSK3-like kinase BIN2 phosphorylates RD26 to potentiate drought signaling in Arabidopsis"
+      - title: "Discovery, Characterization, and Development of Small Molecule Inhibitors of Glycogen Synthase"
         authors:
           - Tang, B.
+        publisher: "Indiana University School of Medicine Dissertation (2020), ProQuest #28001592"
+
+      - title: "GSK3-like kinase BIN2 phosphorylates RD26 to potentiate drought signaling in Arabidopsis"
+        authors:
+          - Tang, B.*
           - et al.
-        publisher: "Plant Journal (2019), co-first author"
+        publisher: "Plant Journal (2019), co-first author; Outstanding Original Research Article Award"
 
       - title: "The AP2/ERF transcription factor TINY modulates brassinosteroid-regulated plant growth and drought responses in Arabidopsis"
         authors:
@@ -142,14 +153,41 @@ cv:
           - et al.
         publisher: "Nature Communications (2017)"
 
+      - title: "The molecular mechanisms of brassinosteroid-regulated drought stress response in Arabidopsis thaliana"
+        authors:
+          - Tang, B.
+        publisher: "Iowa State University Dissertation (2015), ProQuest #88469116"
+
       - title: "QQS orphan gene regulates carbon and nitrogen partitioning across species via NF-YC interactions"
         authors:
           - Li, L.
           - et al.
         publisher: "Proceedings of the National Academy of Sciences (2015)"
 
+    Conferences:
+      - label: "2027"
+        details: "AI/ML for Early Drug Discovery. Drug Discovery Chemistry, San Diego, CA. Invited speaker (upcoming)."
+      - label: "2026"
+        details: "AI Drug Discovery & Development Summit, Boston, MA."
+      - label: "2026"
+        details: "AI Agents in Drug Discovery, Boston, MA."
+      - label: "2026"
+        details: "An Enzyme Activity-Based Workflow for the Identification and Characterization of Covalent Inhibitors. SLAS, Boston, MA."
+      - label: "2025"
+        details: "Automation of Multiplex Biochemical Assays to Enhance Productivity and Reduce Cycle Time. Drug Discovery Chemistry, San Diego, CA."
+      - label: "2023"
+        details: "A Comprehensive Discovery Platform for ELOVL1 Small Molecule Inhibitors Targeting Very Long Chain Fatty Acid Synthesis in Adrenoleukodystrophy. ASMS, Houston, TX."
+      - label: "2019"
+        details: "Structural, Biochemical and Biological Evaluation of Hexachlorophene and Bithionol as Glycogen Synthase Inhibitors. Gordon Research Conference: High Throughput Chemistry & Chemical Biology, New London, NH."
+      - label: "2018"
+        details: "Small-Molecule Inhibitors of Glycogen Synthase as Therapeutics for the Treatment of Lafora Disease. 38th Midwest Enzyme Chemistry Conference, Evanston, IL."
+      - label: "2018"
+        details: "Characterization of Small-Molecule Inhibitors of Glycogen Synthase. 4th International Lafora Workshop, La Jolla, CA."
+      - label: "2017"
+        details: "Characterization of a Small-Molecule Inhibitor of Glycogen Synthase. 3rd Annual Diabetes & Metabolic Disease Symposium, Indianapolis, IN. Invited speaker."
+
     Awards:
-      - title: "Global IDD Awards: Breakthrough Innovation"
+      - title: "Global IDD Award of Breakthrough Innovation"
         authors:
           - Sanofi
         date: 2026
@@ -178,37 +216,68 @@ cv:
           - Huazhong Agricultural University
         date: 2011
         awarder: Huazhong Agricultural University
+        summary: "2009 – 2011"
+
+      - title: "Dean's List"
+        authors:
+          - Huazhong Agricultural University
+        date: 2012
+        awarder: Huazhong Agricultural University
+        summary: "2009 – 2012"
 
     Skills:
-      - name: AI/ML & Predictive Modeling
+      - name: Machine Learning & AI
         icon: fa-solid fa-brain
-        keywords: "Random Forest, XGBoost, SVM, Graph Neural Networks, Chemprop (D-MPNN), Active Learning, Model Benchmarking & Validation, Agentic AI Automation, Claude Code, Chemical Space Analysis, Molecular Fingerprints"
+        keywords: "Deep Learning (PyTorch, TensorFlow, Graph Neural Networks, Chemprop), Classical ML (Random Forest, XGBoost, SVM, scikit-learn), Active Learning, Model Benchmarking & Validation, Agentic AI & LLM Workflows (Claude Code, GitHub, Copilot, Cursor AI, EMET)"
+
+      - name: Cheminformatics & Structural Modeling
+        icon: fa-solid fa-atom
+        keywords: "Boltz-2, AlphaFold, RDKit, QSAR/QSPR, Molecular Fingerprints, Chemical Space Analysis, SAR & Multiparameter Optimization (MPO)"
 
       - name: Programming & Data Science
         icon: fa-solid fa-code
-        keywords: "Python, PyTorch, TensorFlow, scikit-learn, JMP, Git, Kinetic & Dose-Response Modeling, Design of Experiments"
+        keywords: "Python, Git/GitHub, JMP, Design of Experiments (DoE), Kinetic & Dose-Response Modeling"
 
       - name: Protein Science & Structural Biology
         icon: fa-solid fa-dna
-        keywords: "X-ray Crystallography, CCP4, COOT, PyMOL, Recombinant Protein Expression & Purification, Baculovirus/Insect Cell Expression"
+        keywords: "X-ray Crystallography (CCP4, COOT, PyMOL), Recombinant Protein Expression & Purification, Baculovirus/Insect Cell Expression"
 
       - name: Biochemical & Biophysical Methods
         icon: fa-solid fa-flask
-        keywords: "Assay Development (Luminescence, Fluorescence, HTRF), Liquid Chromatography, Mass Spectrometry, Enzyme Kinetics, ITC, DSF"
+        keywords: "Assay Development (FI, FP, HTRF, Luminescence), Enzyme Kinetics, ITC, DSF, Liquid Chromatography, Mass Spectrometry"
 
       - name: Laboratory Automation & HTS
         icon: fa-solid fa-robot
-        keywords: "Echo, inSPIRE, Tecan, Tempest, Mantis, Multidrop"
+        keywords: "Thermo inSPIRE, Echo, Biomek, Tecan, Tempest, Mantis, Multidrop, DNA-Encoded Libraries (DEL), Affinity Selection Mass Spectrometry (ASMS)"
 
     Certificates:
       - name: Machine Learning
-        issuer: O.P. Jindal Global University
+        issuer: Coursera
+        date: 2025
+        icon: fa-solid fa-certificate
+
+      - name: LC-MS Method Development & Validation
+        issuer: American Society for Mass Spectrometry
+        date: 2023
         icon: fa-solid fa-certificate
 
       - name: Neural Networks & Deep Learning
         issuer: Coursera
+        date: 2021
         icon: fa-solid fa-certificate
 
-      - name: LC-MS Method Development & Validation
-        issuer: ASMS
-        icon: fa-solid fa-certificate
+    Professional Service:
+      - label: "Ad-hoc Reviewer"
+        details: "ACS Omega; Biomedicine & Pharmacotherapy; Int. J. Mol. Sci. (2020 – Present)"
+      - label: "American Chemical Society (ACS)"
+        details: "Member, 2020 – Present"
+      - label: "American Society for Mass Spectrometry (ASMS)"
+        details: "Member, 2023 – 2024"
+      - label: "Society for Laboratory Automation and Screening (SLAS)"
+        details: "Member, 2020 – 2022"
+      - label: "American Society for Biochemistry and Molecular Biology (ASBMB)"
+        details: "Member, 2019 – 2020"
+
+    Teaching:
+      - label: "Instructor, Biology 313L: Principles of Genetics Laboratory, Iowa State University (2014 – 2015)"
+        details: "Managed 4 lab sections totaling 80+ undergraduates (student evaluation 4.5/5) and organized a poster competition for 200+ students."
