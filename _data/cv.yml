@@ -4,7 +4,11 @@ cv:
   email: ""
   location: Boston, MA
   image: ""
-  summary: "Ph.D. biochemist and machine learning scientist with 6+ years in pharmaceutical R&D, bridging hands-on biochemistry, biophysics and structure-based design with classical ML, deep learning (GNNs) and active-learning models to accelerate small-molecule drug discovery. Scientific lead for oncology and neurology hit-to-lead campaigns across covalent, PROTAC and molecular glue modalities; architected ML-guided screening pipelines that recovered ~80% of actives while screening only 10–20% of chemical libraries. Trusted advisor to department heads on data-driven Go/No-Go decisions and site lead for the AI Use Case Initiative, upskilling colleagues in LLM and agentic AI workflows to achieve >10-fold efficiency gains. Team-first partner uniting biology, medicinal chemistry, DMPK, preclinical safety and external CROs across global sites to advance programs from target validation to lead optimization."
+  summary: |
+    **Hybrid Technical Expertise:** Machine Learning Scientist with 6+ years in pharmaceutical R&D, bridging hands-on biochemistry, biophysics, and structure-based design with classical ML, deep learning (GNNs), and active-learning models to accelerate small-molecule drug discovery.  
+    **Scientific & AI Leadership:** Scientific lead for oncology and neurology hit-to-lead campaigns across covalent, PROTAC, and molecular glue modalities; architected ML-guided screening pipelines that recovered ~80% of actives while screening only 10–20% of chemical libraries.  
+    **Organizational Impact & Mentoring:** Trusted advisor to department heads on data-driven Go/No-Go decisions and site lead for the AI Use Case Initiative, upskilling colleagues in LLM and agentic AI workflows to achieve >10-fold efficiency gains while mentoring junior scientists.  
+    **Cross-Functional Collaboration:** Team-first partner uniting biology, medicinal chemistry, DMPK, preclinical safety, and external CROs across global sites to seamlessly advance programs from target validation to lead optimization.  
 
   social_networks:
     - network: LinkedIn
@@ -49,6 +53,31 @@ cv:
           - "Solved multiple ligand-bound X-ray crystal structures and partnered on structure-guided medicinal chemistry optimization, boosting compound potency by >300-fold."
           - "Defined compound mechanisms of action through enzyme kinetics, mutagenesis, and SAR studies, identifying potent, non-toxic leads that suppressed glycogen accumulation in disease cell lines."
           - "Enabled external translation by providing preclinical compound characterization to Maze Therapeutics for a program that successfully advanced into Phase I clinical trials."
+
+    Skills:
+      - name: Machine Learning & AI
+        icon: fa-solid fa-brain
+        keywords: "Deep Learning (PyTorch, TensorFlow, Graph Neural Networks, Chemprop), Classical ML (Random Forest, XGBoost, SVM, scikit-learn), Active Learning, Model Benchmarking & Validation, Agentic AI & LLM Workflows (Claude Code, GitHub, Copilot, Cursor AI, EMET)"
+
+      - name: Cheminformatics & Structural Modeling
+        icon: fa-solid fa-atom
+        keywords: "Boltz-2, AlphaFold, RDKit, QSAR/QSPR, Molecular Fingerprints, Chemical Space Analysis, SAR & Multiparameter Optimization (MPO)"
+
+      - name: Programming & Data Science
+        icon: fa-solid fa-code
+        keywords: "Python, Git/GitHub, JMP, Design of Experiments (DoE), Kinetic & Dose-Response Modeling"
+
+      - name: Protein Science & Structural Biology
+        icon: fa-solid fa-dna
+        keywords: "X-ray Crystallography (CCP4, COOT, PyMOL), Recombinant Protein Expression & Purification, Baculovirus/Insect Cell Expression"
+
+      - name: Biochemical & Biophysical Methods
+        icon: fa-solid fa-flask
+        keywords: "Assay Development (FI, FP, HTRF, Luminescence), Enzyme Kinetics, ITC, DSF, Liquid Chromatography, Mass Spectrometry"
+
+      - name: Laboratory Automation & HTS
+        icon: fa-solid fa-robot
+        keywords: "Thermo inSPIRE, Echo, Biomek, Tecan, Tempest, Mantis, Multidrop, DNA-Encoded Libraries (DEL), Affinity Selection Mass Spectrometry (ASMS)"
 
     Education:
       - institution: Indiana University School of Medicine
@@ -186,69 +215,21 @@ cv:
       - label: "2017"
         details: "Characterization of a Small-Molecule Inhibitor of Glycogen Synthase. 3rd Annual Diabetes & Metabolic Disease Symposium, Indianapolis, IN. Invited speaker."
 
-    Awards:
-      - title: "Global IDD Award of Breakthrough Innovation"
-        authors:
-          - Sanofi
-        date: 2026
-        awarder: Sanofi
+    Professional Service:
+      - label: "Ad-hoc Reviewer"
+        details: "ACS Omega; Biomedicine & Pharmacotherapy; Int. J. Mol. Sci. (2020 – Present)"
+      - label: "American Chemical Society (ACS)"
+        details: "Member, 2020 – Present"
+      - label: "American Society for Mass Spectrometry (ASMS)"
+        details: "Member, 2023 – 2024"
+      - label: "Society for Laboratory Automation and Screening (SLAS)"
+        details: "Member, 2020 – 2022"
+      - label: "American Society for Biochemistry and Molecular Biology (ASBMB)"
+        details: "Member, 2019 – 2020"
 
-      - title: "Outstanding Original Research Article Award"
-        authors:
-          - The Plant Journal
-        date: 2019
-        awarder: The Plant Journal
-
-      - title: "Best Poster Award, 3rd Annual Diabetes & Metabolic Disease Symposium"
-        authors:
-          - Indiana University School of Medicine
-        date: 2017
-        awarder: Indiana University School of Medicine
-
-      - title: "DeVault Fellowship, Diabetes & Obesity Research Training Program"
-        authors:
-          - Indiana University School of Medicine
-        date: 2016
-        awarder: Indiana University School of Medicine
-
-      - title: "China National Scholarship (top 1%)"
-        authors:
-          - Huazhong Agricultural University
-        date: 2011
-        awarder: Huazhong Agricultural University
-        summary: "2009 – 2011"
-
-      - title: "Dean's List"
-        authors:
-          - Huazhong Agricultural University
-        date: 2012
-        awarder: Huazhong Agricultural University
-        summary: "2009 – 2012"
-
-    Skills:
-      - name: Machine Learning & AI
-        icon: fa-solid fa-brain
-        keywords: "Deep Learning (PyTorch, TensorFlow, Graph Neural Networks, Chemprop), Classical ML (Random Forest, XGBoost, SVM, scikit-learn), Active Learning, Model Benchmarking & Validation, Agentic AI & LLM Workflows (Claude Code, GitHub, Copilot, Cursor AI, EMET)"
-
-      - name: Cheminformatics & Structural Modeling
-        icon: fa-solid fa-atom
-        keywords: "Boltz-2, AlphaFold, RDKit, QSAR/QSPR, Molecular Fingerprints, Chemical Space Analysis, SAR & Multiparameter Optimization (MPO)"
-
-      - name: Programming & Data Science
-        icon: fa-solid fa-code
-        keywords: "Python, Git/GitHub, JMP, Design of Experiments (DoE), Kinetic & Dose-Response Modeling"
-
-      - name: Protein Science & Structural Biology
-        icon: fa-solid fa-dna
-        keywords: "X-ray Crystallography (CCP4, COOT, PyMOL), Recombinant Protein Expression & Purification, Baculovirus/Insect Cell Expression"
-
-      - name: Biochemical & Biophysical Methods
-        icon: fa-solid fa-flask
-        keywords: "Assay Development (FI, FP, HTRF, Luminescence), Enzyme Kinetics, ITC, DSF, Liquid Chromatography, Mass Spectrometry"
-
-      - name: Laboratory Automation & HTS
-        icon: fa-solid fa-robot
-        keywords: "Thermo inSPIRE, Echo, Biomek, Tecan, Tempest, Mantis, Multidrop, DNA-Encoded Libraries (DEL), Affinity Selection Mass Spectrometry (ASMS)"
+    Teaching:
+      - label: "Instructor, Biology 313L: Principles of Genetics Laboratory, Iowa State University (2014 – 2015)"
+        details: "Managed 4 lab sections totaling 80+ undergraduates (student evaluation 4.5/5) and organized a poster competition for 200+ students."
 
     Certificates:
       - name: Machine Learning
@@ -266,18 +247,45 @@ cv:
         date: 2021
         icon: fa-solid fa-certificate
 
-    Professional Service:
-      - label: "Ad-hoc Reviewer"
-        details: "ACS Omega; Biomedicine & Pharmacotherapy; Int. J. Mol. Sci. (2020 – Present)"
-      - label: "American Chemical Society (ACS)"
-        details: "Member, 2020 – Present"
-      - label: "American Society for Mass Spectrometry (ASMS)"
-        details: "Member, 2023 – 2024"
-      - label: "Society for Laboratory Automation and Screening (SLAS)"
-        details: "Member, 2020 – 2022"
-      - label: "American Society for Biochemistry and Molecular Biology (ASBMB)"
-        details: "Member, 2019 – 2020"
+    Awards:
+      - title: "Global IDD Award of Breakthrough Innovation"
+        resume_line: "Global IDD Award of Breakthrough Innovation, Sanofi"
+        authors:
+          - Sanofi
+        date: 2026
+        awarder: Sanofi
 
-    Teaching:
-      - label: "Instructor, Biology 313L: Principles of Genetics Laboratory, Iowa State University (2014 – 2015)"
-        details: "Managed 4 lab sections totaling 80+ undergraduates (student evaluation 4.5/5) and organized a poster competition for 200+ students."
+      - title: "Outstanding Original Research Article Award"
+        resume_line: "Outstanding Original Research Article Award, Plant Journal"
+        authors:
+          - The Plant Journal
+        date: 2019
+        awarder: The Plant Journal
+
+      - title: "Best Poster Award, 3rd Annual Diabetes & Metabolic Disease Symposium"
+        authors:
+          - Indiana University School of Medicine
+        date: 2017
+        awarder: Indiana University School of Medicine
+
+      - title: "DeVault Fellowship, Diabetes & Obesity Research Training Program"
+        resume_line: "DeVault Fellowship, Diabetes & Obesity Research Training Program, Indiana University"
+        authors:
+          - Indiana University School of Medicine
+        date: 2016
+        awarder: Indiana University School of Medicine
+
+      - title: "China National Scholarship (top 1%)"
+        authors:
+          - Huazhong Agricultural University
+        date: 2011
+        awarder: Huazhong Agricultural University
+        summary: "2009 – 2011"
+
+      - title: "Dean's List"
+        resume_line: "Dean's List, Huazhong Agricultural University"
+        authors:
+          - Huazhong Agricultural University
+        date: 2012
+        awarder: Huazhong Agricultural University
+        summary: "2009 – 2012"
